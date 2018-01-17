@@ -14,7 +14,7 @@ The storage should be used to indicate how many physical items of the componentt
 More in-depth information about the componenttype should be stored as components and documents in the componenttype.
 
 ### Component
-Where the componenttype is a concept, the component is a physical item of that componenttype. A team may have made two copies of a componenttype, each copy should then be represented as a component.
+Where the componenttype is a concept, the component is a physical item of that componenttype, like a prototype. A team may have made two copies of a componenttype, each copy should then be represented as a component.
 
 The component has a status that describes the state of the component. Examples of the status could be: 'Broken', 'Good' or 'Out of house' and so on.
 
@@ -36,6 +36,38 @@ A category is used by componenttypes to describe their familiarity to other comp
 
 ### User
 A user is contains contact information to the person that owns it. A user has a role in each project they are related to: (Guest, Member, Admin or Super Admin)
+
+### Example:
+The project:
+
+_Name: DTU SpoonRunners_
+
+_Members: Bob Spoon and Alice Spork_
+
+contains a their new idea, a spoon!, it is represented as a componenttype:
+
+_Name: Spoon_
+
+_Description: This is the brand new spoon, it is made of plastic and great for eating soup_
+
+The componenttype contains a document describing the design plans for the spoon:
+
+Name: SpoonDesign.pdf
+
+and two prototypes of the spoon as components:
+
+Component 1:
+
+_Status: Missing_
+
+_Comment: This one is red_
+
+Component 2:
+
+_Status: Good_
+
+_Comment: This one is blue_
+
 
 ***
 
