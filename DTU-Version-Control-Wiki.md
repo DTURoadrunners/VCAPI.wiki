@@ -1,4 +1,3 @@
-# DTU Version Control Wiki
 ## A Brief Explanation of The Version Control Objects:
 The version control system builds on some core objects, with the users data, that can be created, updated and deleted:
 ### Project
